@@ -75,4 +75,20 @@ public class PlayerMovement : MonoBehaviour
         float castDistance = halfHeight + groundCheckDistance;
         return Physics.Raycast(center, Vector3.down, castDistance, Ground);
     }
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        
+    }
+
+
+
+
+
+
 }
